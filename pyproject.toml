@@ -1,0 +1,17 @@
+[project]
+name = "test"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "emt-tools-ecosystem",
+]
+
+[tool.uv.sources]
+emt-tools-ecosystem = { git = "https://github.com/aamirEmt/EMT_TOOLS_ECOSYSTEM.git" }
+
+
+
+
