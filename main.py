@@ -7,7 +7,7 @@ from config import (
 )
 from emt_client.config import inject_config
 from tools_factory.factory import get_tool_factory
-from tools_factory.flight.flight_scehma import FlightSearchInput
+#from tools_factory.flight.flight_scehma import FlightSearchInput
 import asyncio
 
 # Inject configuration BEFORE creating any tools
@@ -28,7 +28,7 @@ for tool in factory.list_all_tools():
 #flight_tool = factory.get_tools_by_tags(['flight'])[0]
     #print(flight_tool)
 async def search_example():
-    flight_tool = factory.get_tools_by_tags(['flight'])[0]
+    flight_tool = factory.get_tool('search_flights')
     print(flight_tool)
     result =  await flight_tool.execute( origin="DEL",
     destination="LHR",
@@ -39,7 +39,7 @@ async def search_example():
     infants=0,)
     print(result)
     return result
-if __name__ == "__main__":
-    res = asyncio.run(search_example())
+#if __name__ == "__main__":
+res = asyncio.run(search_example())
 
 
